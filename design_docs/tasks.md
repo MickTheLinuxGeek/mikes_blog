@@ -11,18 +11,18 @@ This document contains a comprehensive, enumerated task list based on the implem
 - [x] 1.4 Install Redis for caching
 - [x] 1.5 Set up Docker and Docker Compose for local development
 - [x] 1.6 Configure environment variables management (.env files)
-- [ ] 1.7 Set up Git repository with proper .gitignore files
+- [x] 1.7 Set up Git repository with proper .gitignore files
 
 ### 2. Backend Django Project Setup
-- [ ] 2.1 Create Django project structure (`django-admin startproject blog_backend`)
-- [ ] 2.2 Create Django apps: `blog`, `accounts`, `comments`
-- [ ] 2.3 Install and configure Django REST Framework
-- [ ] 2.4 Install and configure django-cors-headers
-- [ ] 2.5 Install additional dependencies: psycopg2-binary, pillow, redis, celery
-- [ ] 2.6 Configure Django settings for development and production
-- [ ] 2.7 Set up PostgreSQL database connection
-- [ ] 2.8 Configure Redis connection for caching
-- [ ] 2.9 Set up Django admin interface
+- [x] 2.1 Create Django project structure (`django-admin startproject blog_backend`)
+- [x] 2.2 Create Django apps: `blog`, `accounts`, `comments`
+- [x] 2.3 Install and configure Django REST Framework
+- [x] 2.4 Install and configure django-cors-headers
+- [x] 2.5 Install additional dependencies: psycopg2-binary, pillow, redis, celery
+- [x] 2.6 Configure Django settings for development and production
+- [x] 2.7 Set up PostgreSQL database connection
+- [x] 2.8 Configure Redis connection for caching
+- [x] 2.9 Set up Django admin interface
 
 ### 3. Frontend React Project Setup
 - [ ] 3.1 Create React TypeScript application (`npx create-react-app blog_frontend --template typescript`)
