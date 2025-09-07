@@ -25,15 +25,15 @@ This document contains a comprehensive, enumerated task list based on the implem
 - [x] 2.9 Set up Django admin interface
 
 ### 3. Frontend React Project Setup
-- [ ] 3.1 Create React TypeScript application (`npx create-react-app blog_frontend --template typescript`)
-- [ ] 3.2 Install Redux Toolkit and React Redux
-- [ ] 3.3 Install React Router DOM for routing
-- [ ] 3.4 Install and configure Tailwind CSS
-- [ ] 3.5 Install Axios for API communication
-- [ ] 3.6 Install TinyMCE React component
-- [ ] 3.7 Install additional UI libraries (@headlessui/react)
-- [ ] 3.8 Set up project folder structure
-- [ ] 3.9 Configure TypeScript settings and types
+- [x] 3.1 Create React TypeScript application (`npx create-react-app blog_frontend --template typescript`)
+- [x] 3.2 Install Redux Toolkit and React Redux
+- [x] 3.3 Install React Router DOM for routing
+- [x] 3.4 Install and configure Tailwind CSS
+- [x] 3.5 Install Axios for API communication
+- [x] 3.6 Install TinyMCE React component
+- [x] 3.7 Install additional UI libraries (@headlessui/react)
+- [x] 3.8 Set up project folder structure
+- [x] 3.9 Configure TypeScript settings and types
 
 ### 4. Database Models & Schema
 - [ ] 4.1 Create UserProfile model extending Django User
