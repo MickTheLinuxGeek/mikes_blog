@@ -36,15 +36,15 @@ This document contains a comprehensive, enumerated task list based on the implem
 - [x] 3.9 Configure TypeScript settings and types
 
 ### 4. Database Models & Schema
-- [ ] 4.1 Create UserProfile model extending Django User
-- [ ] 4.2 Create BlogPost model with all required fields
-- [ ] 4.3 Create Comment model with nested comment support
-- [ ] 4.4 Create Tag model
-- [ ] 4.5 Create Category model with hierarchical support
-- [ ] 4.6 Set up model relationships and foreign keys
-- [ ] 4.7 Create and run initial database migrations
-- [ ] 4.8 Set up database indexes for performance
-- [ ] 4.9 Create model admin interfaces
+- [x] 4.1 Create UserProfile model extending Django User
+- [x] 4.2 Create BlogPost model with all required fields
+- [x] 4.3 Create Comment model with nested comment support
+- [x] 4.4 Create Tag model
+- [x] 4.5 Create Category model with hierarchical support
+- [x] 4.6 Set up model relationships and foreign keys
+- [x] 4.7 Create and run initial database migrations
+- [x] 4.8 Set up database indexes for performance
+- [x] 4.9 Create model admin interfaces
 
 ### 5. Basic Authentication System
 - [ ] 5.1 Install and configure Django REST Auth
