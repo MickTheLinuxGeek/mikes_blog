@@ -1,0 +1,12 @@
+Welcome to {{ current_site.name }}!
+
+Thank you for signing up. To complete your registration, please confirm your email address by clicking the link below:
+
+{{ activate_url }}
+
+This link will expire in 3 days.
+
+If you didn't create an account, please ignore this email.
+
+Best regards,
+The {{ current_site.name }} Team

@@ -8,3 +8,6 @@ celery==5.3.4
 python-dotenv==1.0.1
 django-redis==5.4.0
 dj-database-url==2.2.0
+dj-rest-auth[with_social]==7.0.1
+django-allauth==65.11.1
+djangorestframework-simplejwt==5.5.1

@@ -1,0 +1,16 @@
+Email Confirmation - {{ current_site.name }}
+
+Hello {{ user.get_full_name|default:user.username }},
+
+You have requested to confirm this email address for your {{ current_site.name }} account.
+
+Please confirm your email address by clicking the link below:
+
+{{ activate_url }}
+
+This link will expire in 3 days.
+
+If you didn't request this email confirmation, please ignore this email.
+
+Best regards,
+The {{ current_site.name }} Team

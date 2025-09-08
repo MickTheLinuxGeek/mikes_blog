@@ -21,6 +21,11 @@ from django.conf.urls.static import static
 from rest_framework.routers import DefaultRouter
 from rest_framework.response import Response
 from rest_framework.decorators import api_view
+from rest_framework_simplejwt.views import (
+    TokenObtainPairView,
+    TokenRefreshView,
+    TokenVerifyView,
+)
 
 # Import custom admin configuration
 from . import admin as custom_admin
@@ -37,6 +42,8 @@ def api_root(request):
         'endpoints': {
             'admin': '/admin/',
             'api': '/api/',
+            'auth': '/api/auth/',
+            'token': '/api/token/',
             'docs': '/api/docs/',
         }
     })
@@ -53,8 +60,23 @@ urlpatterns = [
     path('api/', api_root, name='api-root'),
     path('api/', include(router.urls)),
     
-    # API authentication (will be added later)
-    path('api/auth/', include('rest_framework.urls')),
+    # Django REST Auth endpoints
+    path('api/auth/', include('dj_rest_auth.urls')),
+    path('api/auth/registration/', include('dj_rest_auth.registration.urls')),
+    
+    # Django Allauth endpoints (for email confirmation)
+    path('accounts/', include('allauth.urls')),
+    
+    # JWT Token endpoints
+    path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
+    path('api/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
+    path('api/token/verify/', TokenVerifyView.as_view(), name='token_verify'),
+    
+    # User accounts endpoints
+    path('api/accounts/', include('accounts.urls')),
+    
+    # DRF browsable API authentication
+    path('api/auth/browsable/', include('rest_framework.urls')),
 ]
 
 # Serve media files in development
